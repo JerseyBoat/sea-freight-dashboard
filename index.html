@@ -230,6 +230,7 @@
             <label for="profile-select" class="profile-label">Vessel profile:</label>
             <select id="profile-select">
                 <option value="ropax" selected>Stena Vinga (RoRo Pax)</option>
+                <option value="cote">Côte d'Albâtre (RoRo Pax)</option>
                 <option value="caesarea">Caesarea Trader (RoRo Freight)</option>
                 <option value="arrow">Arrow (RoRo Freight)</option>
             </select>
@@ -314,6 +315,14 @@
         ropax: {
             id: "ropax",
             label: "Stena Vinga (RoRo Pax)",
+            windSafe: 22.0,
+            windRed: 35.0,
+            seaSafe: 2.0,
+            seaRed: 3.0
+        },
+        cote: {
+            id: "cote",
+            label: "Côte d'Albâtre (RoRo Pax)",
             windSafe: 22.0,
             windRed: 35.0,
             seaSafe: 2.0,
@@ -690,7 +699,7 @@
 
 Please find the latest 5-day weather and sea forecast for the Portsmouth to Jersey route.
 
-The table summarises the highest expected wind speeds, wave and swell heights and indicative sea state for morning, midday and overnight periods at the ${loc.name}.
+The table summarises the highest expected wind speeds, wave and swell heights, and indicative sea state for morning, midday and overnight periods at the ${loc.name}.
 
 The risk indication reflects typical operating parameters for ${profile.label}.
 
